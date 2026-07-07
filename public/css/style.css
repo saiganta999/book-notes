@@ -1,0 +1,29 @@
+.navbar{
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.card{
+    overflow:hidden;
+}
+
+.card-header{
+    font-weight:bold;
+    font-size:24px;
+}
+
+.form-control{
+    border-radius:10px;
+}
+
+textarea{
+    resize:none;
+}
+
+.btn{
+    border-radius:10px;
+}
+
+body{
+    background:linear-gradient(135deg,#e0f2fe,#f8fafc);
+}
